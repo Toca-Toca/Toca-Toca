@@ -89,18 +89,28 @@
       <p>Developed complex, theme-aware GUI applications for productivity and hardware monitoring with features like local font parsing and real-time data visualization.</p>
     </td>
   </tr>
+</table>
+
+<table align="center">
   <tr>
-    <td width="33%"></td>
-    <td align="center" width="33%">
-      <h3>🌀 Radial code system</h3>
+    <td align="center" width="50%" valign="top">
+      <h3><a href="https://github.com/Toca-Toca/radial-qr">🌀 Radial QR System</a></h3>
       <br>
       <picture>
         <img src="./assets/radial_animated.svg" width="160" alt="Radial QR Code" />
       </picture>
       <br><br>
-      <p>I built my own visual encoding system from scratch! It encodes data into a circular pattern of colored nodes (Green=1, Red=0) structured in concentric rings. It features a dynamic marker system, checksum parity, and a decoder that uses <b>OpenCV</b> to calibrate orientation via an anchor ring, read metadata, and extract the encoded bytes. The animation above encodes my name <b>"Tacco"</b>.</p>
+      <p>A custom visual encoding system built from scratch! Encodes UTF-8 data into concentric rings of colored nodes (Green=1, Red=0) with a dynamic marker system, checksum parity, and an <b>OpenCV</b> decoder that calibrates orientation via an anchor ring. The animation above encodes my name <b>"Tacco"</b>.</p>
     </td>
-    <td width="33%"></td>
+    <td align="center" width="50%" valign="top">
+      <h3><a href="https://github.com/Toca-Toca/ithkuil-translator">🔣 Ithkuil IV Translator</a></h3>
+      <br>
+      <picture>
+        <img src="https://raw.githubusercontent.com/Toca-Toca/ithkuil-translator/main/examples/absence_zsnout.png" width="260" alt="New Ithkuil Calligraphic Script Output" />
+      </picture>
+      <br><br>
+      <p>A bidirectional <b>neuro-symbolic</b> English ↔ New Ithkuil (Ithkuil IV) translator. Combines LLM semantic parsing (<b>llama.cpp</b>, <b>Gemini</b>, <b>Ollama</b>) + <b>Pydantic</b> schemas with a deterministic Slot II–X morphological compiler/decompiler and calligraphic SVG/PNG script renderer.</p>
+    </td>
   </tr>
 </table>
 
